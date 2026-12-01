@@ -1,1 +1,26 @@
-[{"region":"New Hampshire","headline":"Quick pop of SSE/SE swell cleans up over the PM with W winds.","body":"Dawn to Midday: We have a quick moving front slated to move through the region to start the work week. This sets up rising surf through the morning but not much to target due to southerly breezes.\nAfternoon Outlook: Surf trends fun as more size fills in and winds turn westerly with the frontal passage early afternoon. This doesn't look like pumping surf but the last couple hours of the day have some peaky waist+ high surf at the better spots. Best window of the week.","captured_at":"2026-11-30T11:14:57.995Z"},{"region":"Maine","headline":"Quick pop of SSE swell cleans up late day for E facing breaks with W winds.","body":"Dawn to Midday: We have a quick moving front slated to move through the region to start the work week. This sets up rising surf through the morning but not much to target due to southerly breezes.\nAfternoon Outlook: Surf trends fun for E facing breaks as more size fills in and winds turn westerly with the frontal passage early afternoon. This doesn't look like pumping surf but the last couple hours of the day have some peaky waist-chest high surf at the better spots. Best window of the week.","captured_at":"2026-11-30T11:14:57.995Z"},{"region":"Rhode Island","headline":"Quick pop of S swell cleans up at E facing breaks over the PM with moderate W winds.","body":"Dawn to Midday: We have a quick moving front slated to move through the region to start the work week. This sets up rising surf through the morning but not much to target due to southerly breezes.\nAfternoon Outlook: Surf trends fun as more size fills in and winds turn westerly with the frontal passage. This doesn't look perfect but the last couple hours of the day have some waist-chest high surf at the better spots.","captured_at":"2026-11-30T11:14:57.995Z"},{"region":"North New Jersey","headline":"Fun SSE swell cleans up. The best window of the week with rippable rights.","body":"Dawn to Midday: Fun-size SSE swell moves in and a passing front will make for offshore winds. Surf starts the day still disorganized but looks to clean up through the AM/midday. Winds look stronger than ideal but this is worth targeting given the lackluster outlook for the rest of the week. Mostly waist-chest high but best spots in Ocean County should have shoulder high sets. \nAfternoon Outlook: Lingering S swell keeps fun-size surf going with breezy WNW winds, clean conditions.","captured_at":"2026-11-30T11:14:57.995Z"}]
+[
+ {
+  "region": "New Hampshire",
+  "headline": "Minor leftover traces with offshore winds. Not much left to work with but AM is best.",
+  "body": "Dawn to Midday: Small SE swell we have leftover from Monday looks to drop out to minor levels. Mostly knee high with a few bigger sets possible early on. Conditions are clean but there won't be much surf. However, the small size is very user-friendly. \nAfternoon Outlook: Surf trends even smaller for the PM with offshore winds.",
+  "captured_at": "2026-12-01T11:14:53.780Z"
+ },
+ {
+  "region": "Maine",
+  "headline": "Minor leftover traces with offshore winds. Not much left to work with but AM is best.",
+  "body": "Dawn to Midday: Small SE swell we have leftover from Monday looks to drop out to minor levels. Mostly knee high with a few bigger sets possible early on. Conditions are clean but there won't be much surf. However, the small size is very user-friendly. \nAfternoon Outlook: Surf trends even smaller for the PM with offshore winds.",
+  "captured_at": "2026-12-01T11:14:53.780Z"
+ },
+ {
+  "region": "Rhode Island",
+  "headline": "Small but fun S swell leftovers ease. NW winds and clean conditions for many spots. AM is best.",
+  "body": "Dawn to Midday: Small S swell we have leftover from Monday looks to drop but the morning is still waist high or so at better spots. Maybe a few bigger sets possible early on. Conditions are clean and the small size is very user-friendly. \nAfternoon Outlook: Surf trends even smaller for the PM with offshore winds. Waves for the big boards but not much else.",
+  "captured_at": "2026-12-01T11:14:53.780Z"
+ },
+ {
+  "region": "North New Jersey",
+  "headline": "Easing surf but the morning is favorable for big boards. Clean conditions.",
+  "body": "Dawn to Midday: Small SSE/SE swell we have leftover from Monday looks to drop out through the day but the morning looks favorable for the big boards on the lower/incoming tide. Knee-thigh high surf for the most part. Conditions are pretty clean with WNW/NW winds that ease. \nAfternoon Outlook: Most breaks are knee high or less for the PM hours. Looking weak but the late day dropping tide should still be rideable at better sandbars.",
+  "captured_at": "2026-12-01T11:14:53.780Z"
+ }
+]
