@@ -1,1 +1,26 @@
-[{"region":"New Hampshire","headline":"Knee high traces with light AM winds. PM southerly breezes.","body":"Dawn to Midday: Surf looks flat for many with knee high swell lines at best. Clean at least but not much to ride.\nAfternoon Outlook: Surf remains pretty much flat, and winds swing more onshore SSW/SW for increasing texture.","captured_at":"2026-12-02T11:14:39.528Z"},{"region":"Maine","headline":"Knee high traces with light AM winds. PM southerly breezes.","body":"Dawn to Midday: Surf looks flat for many with knee high swell lines at best. Clean at least but not much to ride.\nAfternoon Outlook: Surf remains pretty much flat, and winds swing more onshore SSW/SW for increasing texture.","captured_at":"2026-12-02T11:14:39.528Z"},{"region":"Rhode Island","headline":"Knee high traces with light AM winds. PM southerly breezes.","body":"Dawn to Midday: Surf looks flat for many with knee high swell lines at best. \nAfternoon Outlook: Surf remains minor and southerly winds develop for increasing texture.","captured_at":"2026-12-02T11:14:39.528Z"},{"region":"North New Jersey","headline":"Slow pattern, minor to minimal surf. Light AM winds with PM southerly breezes.","body":"Dawn to Midday: Not expecting much surf. Many spots look around knee high early and then pretty much flat as the high tide approaches. \nAfternoon Outlook: Most breaks are nearly flat with southerly winds adding texture.","captured_at":"2026-12-02T11:14:39.528Z"}]
+[
+ {
+  "region": "New Hampshire",
+  "headline": "Slow pattern with SSW/SW winds and weak local windswell at exposed breaks.",
+  "body": "Dawn to Midday: Surf is small and poor with SSW/SW winds and onshore texture at the exposed breaks.\nAfternoon Outlook: Surf trends rideable at the most exposed breaks but SSW/SW winds also produce poor conditions for those same zones. Junky thigh-waist high crumbles at best.",
+  "captured_at": "2026-12-03T11:14:55.095Z"
+ },
+ {
+  "region": "Maine",
+  "headline": "Knee high traces with light AM winds. PM southerly breezes.",
+  "body": "Dawn to Midday: Surf looks flat for many with knee high swell lines at best. Clean at least but not much to ride.\nAfternoon Outlook: Surf remains pretty much flat, and winds swing more onshore SSW/SW for increasing texture.",
+  "captured_at": "2026-12-02T11:14:39.528Z"
+ },
+ {
+  "region": "Rhode Island",
+  "headline": "Slow pattern with SSW/SW winds and weak local windswell at exposed breaks.",
+  "body": "Dawn to Midday: Surf is small and poor with SSW/SW winds and onshore texture at the exposed breaks.\nAfternoon Outlook: Surf trends rideable at the most exposed breaks but SSW/SW winds also produce poor conditions for those same zones. Junky thigh high crumbles at best.",
+  "captured_at": "2026-12-03T11:14:55.095Z"
+ },
+ {
+  "region": "North New Jersey",
+  "headline": "Slow pattern, minor to minimal surf. Light AM winds with PM southerly breezes.",
+  "body": "Dawn to Midday: Not expecting much surf. Many spots look around knee high early and then pretty much flat as the high tide approaches. \nAfternoon Outlook: Most breaks are nearly flat with southerly winds adding texture.",
+  "captured_at": "2026-12-02T11:14:39.528Z"
+ }
+]
