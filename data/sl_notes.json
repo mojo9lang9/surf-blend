@@ -1,1 +1,26 @@
-[{"region": "New Hampshire", "headline": "Tiny traces with mostly flat surf.", "body": "Dawn to Midday: Another slow morning of waves with offshore winds and clean conditions.\nAfternoon Outlook: Surf remains basically flat and winds trend light onshore.", "captured_at": "2026-12-04T11:14:24.263Z"}, {"region": "Maine", "headline": "Tiny traces with mostly flat surf.", "body": "Dawn to Midday: Another slow morning of waves with offshore winds and clean conditions.\nAfternoon Outlook: Surf remains basically flat and winds trend light onshore.", "captured_at": "2026-12-04T11:14:24.263Z"}, {"region": "Rhode Island", "headline": "Tiny traces with mostly flat surf. Offshore wind trend E/SE.", "body": "Dawn to Midday: Another slow morning of waves with offshore winds and clean conditions.\nAfternoon Outlook: Surf remains minimal and winds trend E/SE onshore.", "captured_at": "2026-12-04T11:14:24.263Z"}, {"region": "North New Jersey", "headline": "Another slow day of waves. Onshore winds develop for the afternoon.", "body": "Dawn to Midday: Minor traces. N/NW winds and side textured conditions.\nAfternoon Outlook: Surf remains minimal and winds trend E/SE onshore.", "captured_at": "2026-12-04T11:14:24.263Z"}]
+[
+ {
+  "region": "New Hampshire",
+  "headline": "Building SE swell with improving conditions late day. Afternoon window trends fun.",
+  "body": "Dawn to Midday: A quick moving low pressure system is slated to shift by the region over the weekend and we should see a pop of SE swell as a result. Onshore SE winds add texture/chop early on.\nAfternoon Outlook: Winds are looking to trend more WNW/W for the afternoon, allowing most breaks to clean up. Not a super significant looking round of surf here, but rideable waves on the weekend are worth targeting. Surf in the thigh to maybe waist high range or so.",
+  "captured_at": "2026-12-05T11:14:33Z"
+ },
+ {
+  "region": "Maine",
+  "headline": "Building SE swell with improving conditions late day. Afternoon window trends fun.",
+  "body": "Dawn to Midday: A quick moving low pressure system is slated to shift by the region over the weekend and we should see a pop of SE swell as a result. Onshore SE winds add texture/chop early on.\nAfternoon Outlook: Winds are looking to trend more WNW/W for the afternoon, allowing most breaks to clean up. Not a super significant looking round of surf here, but rideable waves on the weekend are worth targeting. Surf in the waist high range or so.",
+  "captured_at": "2026-12-05T11:14:33Z"
+ },
+ {
+  "region": "Rhode Island",
+  "headline": "Building S swell with improving conditions. Fun log waves develop at E facers for the afternoon.",
+  "body": "Dawn to Midday: A quick moving low pressure system is slated to shift by the region over the weekend and we see a pop of short period S swell as a result. Winds look to trend more W/WNW through the morning, allowing E facing breaks to clean up. Surf is pretty small through the morning, so I would wait on it.\nAfternoon Outlook: Small pop of thigh-waist high S swell fills in at top exposures with clean conditions at E facers. Best at beach breaks.",
+  "captured_at": "2026-12-05T11:14:33Z"
+ },
+ {
+  "region": "North New Jersey",
+  "headline": "Building small shot of S swell with improving conditions. Fun surf for the logs develops.",
+  "body": "Dawn to Midday: A quick moving low pressure system shifts by the region over the weekend and we see a small pop of S swell as a result. Winds look to trend more W through the morning, allowing the thigh high range surf to clean up. Pulled the star just because it looks so weak.\nAfternoon Outlook: Not a super significant looking round of surf here, but rideable waves on the weekend are worth targeting. Winds remain favorable into the afternoon and the surf is fun enough for the big boards.",
+  "captured_at": "2026-12-05T11:14:33Z"
+ }
+]
