@@ -1,1 +1,26 @@
-[{"region":"New Hampshire","headline":"Stronger southerly winds and windswell on deck, but conditions are poor.","body":"Dawn to Midday: We are on track to see another round of building southerly windswell but winds are unfavorable.\nAfternoon Outlook: Surf builds into the well overhead to 2x overhead range and winds stay onshore for poor conditions.","captured_at":"2026-12-24T11:13:49.748Z"},{"region":"Maine","headline":"Small barely loggable swell mix with building southerly winds.","body":"Dawn to Midday: Small barely loggable surf with onshore winds adding texture.\nAfternoon Outlook: Surf remains minor with onshore winds.","captured_at":"2026-12-23T11:13:43.785Z"},{"region":"Rhode Island","headline":"Stronger southerly winds and windswell on deck, but conditions are poor.","body":"Dawn to Midday: We are on track to see another round of building southerly windswell but winds are unfavorable.\nAfternoon Outlook: Surf builds into the well overhead to 2x overhead range and winds stay onshore for poor conditions.","captured_at":"2026-12-24T11:13:49.748Z"},{"region":"North New Jersey","headline":"Stronger southerly winds and windswell on deck, but conditions are poor.","body":"Dawn to Midday: We are on track to see another round of building southerly windswell but winds are unfavorable.\nAfternoon Outlook: Surf builds into the well overhead to 2x overhead range and winds stay onshore for poor conditions.","captured_at":"2026-12-24T11:13:49.748Z"}]
+[
+ {
+  "region": "New Hampshire",
+  "headline": "Solid shot of SE swell with winds going offshore in the morning. Looking good midday/PM.",
+  "body": "Dawn to Midday: Well overhead and unruly to start, but SW winds begin to shift W mid morning, starting the clean up. I would give it time though. \nAfternoon Outlook: W winds though midday, allowing conditions to improve through the afternoon. Looking for surf in the overhead+ range early, slowly easing into the bit overhead range late day. Very challenging, strong surf is most manageable late day, so that is the window to target.",
+  "captured_at": "2026-12-25T11:14:13.026Z"
+ },
+ {
+  "region": "Maine",
+  "headline": "Solid shot of SE swell with winds going more W/WSW by midday. Good surf develops for the PM.",
+  "body": "Dawn to Midday: Raw and unruly 2x overhead surf early, but starting to improve around lunch.\nAfternoon Outlook: Winds trend more offshore W/WSW by midday, allowing conditions to improve at the more E facing breaks through the afternoon. Well overhead to 2x overhead range surf early PM, slowly easing into the easily overhead range late day. Very challenging, strong surf is most manageable late day, so that is the window to target.",
+  "captured_at": "2026-12-25T11:14:13.026Z"
+ },
+ {
+  "region": "Rhode Island",
+  "headline": "Very solid S swell, many breaks overloaded in AM but select E facing/protected breaks improve.",
+  "body": "Dawn to Midday: Double overhead+ surf to start overloads most exposed areas. Winds trend W/WSW through the morning allowing conditions to improve through midday, but it is raw and unruly early. Select areas look doable later in the morning.\nAfternoon Outlook: Surf in the 2x overhead range to be slowly easing into the well overhead range late day. Very challenging, strong surf is most manageable through the afternoon at east facing and protected spots, so that is the window to target.",
+  "captured_at": "2026-12-25T11:14:13.026Z"
+ },
+ {
+  "region": "North New Jersey",
+  "headline": "Stronger southerly winds and windswell on deck, but conditions are poor.",
+  "body": "Dawn to Midday: We are on track to see another round of building southerly windswell but winds are unfavorable.\nAfternoon Outlook: Surf builds into the well overhead to 2x overhead range and winds stay onshore for poor conditions.",
+  "captured_at": "2026-12-24T11:13:49.748Z"
+ }
+]
